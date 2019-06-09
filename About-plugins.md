@@ -1,5 +1,3 @@
-# About plugins
-
 Every Julia plugin is essentially a Java class implementing a particular interface. Specifically:
 
 * `org.altervista.mbilotta.julia.NumberFactory` for classes that provide **number factories**.
