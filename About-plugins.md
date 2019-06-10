@@ -16,7 +16,17 @@ _properties of a plugin class_, we will always refer to properties not declared 
 
 Properties of a plugin class may also be readable and the eventual getter methods will be called right after construction to check for the presence of default values. A returned null indicates the absence of such default for a particular property.
 
-## Supported property types
+## Currently supported property types
+
+* `int`
+* `double`
+* `org.altervista.mbilotta.julia.Decimal`
+* `org.altervista.mbilotta.julia.math.Real`
+* `boolean`
+* any `enum` type
+* `org.altervista.mbilotta.julia.Gradient`
+* `java.awt.Color`
+* any other type provided some static methods needed by Julia are declared in the plugin class.
 
 TODO
 
