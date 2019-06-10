@@ -6,4 +6,8 @@ Every Julia plugin is essentially a Java class implementing a particular interfa
 
 These interfaces cannot be mixed. You can't have a class that is, say, both a formula and a representation.
 
-Beside methods required by its inteface, plugin classes may expose **properties** like JavaBeans do. Properties are used to provide computation parameters to the end-user. 
+Beside methods required by its inteface, plugin classes may expose **properties** like JavaBeans do. Properties are used to provide computation parameters to the end-user. So properties of plugin classes must be:
+
+* **public**
+* **writeable** (they must have a setter method).
+
