@@ -11,4 +11,8 @@ Beside methods required by its inteface, plugin classes may expose **properties*
 * **public**
 * **writeable** (they must have a setter method).
 
-Of course the second requirement does not apply to properties specified by the plugin interface.
+Of course the second requirement does not apply to properties declared by the plugin interface. Those properties are not subject to any of the constraints discussed in this page. Unless otherwise stated, when talking about
+_properties of a plugin class_, we will always refer to properties not declared by the plugin interface.
+
+Properties of plugin classes may also be readable and the eventual getter methods of will be called right after construction to check if the property has a default. A return value of null indicates the absence of such default.
+.
