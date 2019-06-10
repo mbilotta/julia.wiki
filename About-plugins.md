@@ -15,3 +15,11 @@ Of course the second requirement does not apply to properties declared by the pl
 _properties of a plugin class_, we will always refer to properties not declared by the plugin interface.
 
 Properties of a plugin class may also be readable and the eventual getter methods will be called right after construction to check for the presence of default values. A returned null indicates the absence of such default for a particular property.
+
+## Supported property types
+
+TODO
+
+## Plugin descriptors
+
+TODO
