@@ -26,7 +26,7 @@ Properties of a plugin class may also be readable and the eventual getter method
 * any `enum` type
 * `org.altervista.mbilotta.julia.Gradient`
 * `java.awt.Color`
-* any other type provided some static methods needed by Julia are declared in the plugin class.
+* any other type provided the plugin class declares some static methods needed by Julia.
 
 TODO
 
