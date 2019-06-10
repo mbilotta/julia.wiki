@@ -1,1 +1,1 @@
-Welcome to the julia wiki!
+Welcome to the Julia wiki!
