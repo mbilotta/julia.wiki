@@ -11,3 +11,4 @@ Beside methods required by its inteface, plugin classes may expose **properties*
 * **public**
 * **writeable** (they must have a setter method).
 
+Of course the second requirement does not apply to properties specified by the plugin interface.
